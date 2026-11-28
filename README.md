@@ -1,4 +1,5 @@
 # StreamWise
+**Live Demo:** [https://streamwise-liard.vercel.app/](https://streamwise-liard.vercel.app/)
 
 A smart OTT subscription recommendation system built with React and Vite.
 
